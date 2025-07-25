@@ -71,7 +71,7 @@ pip install PyQt5 pandas requests pygame
 </ul>
 
 <h2>📞 Need Help?</h2>
-  <p>For issues, raise an issue on the <a href="https://github.com/yourusername/QuranIQ/issues">GitHub Issues page</a> or contact the maintainer via GitHub.</p>
+  <p>For issues, raise an issue on the <a href="https://github.com/muneeb-shafique/QuranIQ/issues">GitHub Issues page</a> or contact the maintainer via GitHub.</p>
 
   <h2>✅ You're Good to Go!</h2>
   <p>Enjoy using <strong>QuranIQ</strong> — a modern, offline-friendly Quran & Hadith app powered by PyQt5.</p>
